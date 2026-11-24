@@ -8,13 +8,13 @@
     yt-dlp change, and a codex-only run should show up within days.
   - Check: a lock commit whose message has only an "AI variant" part. The custom image's
     `published` and its Docker Hub tags must be unchanged by that run.
-- Branch `ai-variant-attestation-retry` adds the retry to `verify-attestation-ai` and
-  carries the work record. Merging it publishes both images once (a workflow change is
-  not Markdown); the user decides when.
-- `.work/` pushes never publish, because every record file is Markdown (journal
-  correction).
+- Both attestation checks now retry for up to 15 minutes (`done.md`). Docker Hub's listing
+  delay happens on both repositories and is common: the latest run needed 1–2 retries.
+- `.work/` pushes never publish, because every record file is Markdown.
+- This record update is on local branch `ai-variant-record-2`. It is not pushed yet; it can
+  go to `main` at any time without publishing.
 
 ## Proposal
 
-After the user's merge decision, wait for a codex- or agy-only run to confirm done-means
+Wait for a codex- or agy-only run to confirm done-means
 3. Then run the final independent check and close the work.
