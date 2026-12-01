@@ -1,8 +1,8 @@
 {
   "n8n": {
-    "version": "2.49.8",
-    "image_digest": "sha256:9a83f64039070a846723cdf7d95b85db9ad1e6fadb38cad1ca12eceb04e04f33",
-    "runners_digest": "sha256:8139b6e36b45c93d4300f3c3742648a81b0e96fd7f4f56a10a25823d009c13eb"
+    "version": "2.49.9",
+    "image_digest": "sha256:ad0b4e4601b7bdc1bcf21aa19532001536e6db37410854a5bd8558351f08eeea",
+    "runners_digest": "sha256:8d1fcd5f0f2d441f1adb24e890faaab9be2fa69167c74361cb440acaab30465f"
   },
   "yt_dlp": {
     "tag": "2026.11.24.232653",
@@ -30,17 +30,17 @@
     }
   },
   "published": {
-    "build_tag": "2.49.8-20261127-0824",
-    "image_digest": "sha256:bb9f983cc7a7f09c7a9aac9132d2326a5ff72dc58bac8360b7c2f12143a54def"
+    "build_tag": "2.49.9-20261201-0157",
+    "image_digest": "sha256:8536710192ca8d9c54e6ce0fd36d99aca1b2a9842c1b5de3486d6975e76bb384"
   },
   "published_ai_variant": {
-    "build_tag": "2.49.8-20261129-0722",
-    "image_digest": "sha256:2618c333d88bbcd7a5681d1c84766004e92e54d299a8dc51c1201f2e5cd8807c",
+    "build_tag": "2.49.9-20261201-0157",
+    "image_digest": "sha256:7bd5f05c256c12c96ef47ff7053363e68a33980b5277b8bb9518328dd9482f52",
     "build_inputs": {
       "n8n": {
-        "version": "2.49.8",
-        "image_digest": "sha256:9a83f64039070a846723cdf7d95b85db9ad1e6fadb38cad1ca12eceb04e04f33",
-        "runners_digest": "sha256:8139b6e36b45c93d4300f3c3742648a81b0e96fd7f4f56a10a25823d009c13eb"
+        "version": "2.49.9",
+        "image_digest": "sha256:ad0b4e4601b7bdc1bcf21aa19532001536e6db37410854a5bd8558351f08eeea",
+        "runners_digest": "sha256:8d1fcd5f0f2d441f1adb24e890faaab9be2fa69167c74361cb440acaab30465f"
       },
       "yt_dlp": {
         "tag": "2026.11.24.232653",
