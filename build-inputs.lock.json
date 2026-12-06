@@ -5,10 +5,10 @@
     "runners_digest": "sha256:8d1fcd5f0f2d441f1adb24e890faaab9be2fa69167c74361cb440acaab30465f"
   },
   "yt_dlp": {
-    "tag": "2026.12.04.232701",
+    "tag": "2026.12.06.003813",
     "sha256": {
-      "yt-dlp_musllinux": "d8720bd09964bb5257c249a8d80b1679597e8ad1bb0dcee52fe261ea8bbf544b",
-      "yt-dlp_musllinux_aarch64": "c9d87ed0f74aab7dafcdd8c6e36050547e464285264093c227bf71d66b8dd156"
+      "yt-dlp_musllinux": "8502569f63b18d21efb38e96bc97657333401bf4dfcf0679cb57b643ab908ff5",
+      "yt-dlp_musllinux_aarch64": "382735259c62acf826ebd8c7c6e1026135bbaf397407ed35f246af492946fdec"
     }
   },
   "ffmpeg": {
@@ -30,12 +30,12 @@
     }
   },
   "published": {
-    "build_tag": "2.49.9-20261205-0740",
-    "image_digest": "sha256:a3844cc1a531550af2a950fbf6078f99f4b03ab46c23269872fc40d0c760601f"
+    "build_tag": "2.49.9-20261206-0727",
+    "image_digest": "sha256:9390135380b3f568619d6d44fed67fd69a9436f2891493b4b183c3ca5aa31b3f"
   },
   "published_ai_variant": {
-    "build_tag": "2.49.9-20261205-0740",
-    "image_digest": "sha256:67b652876d1fad8c71bf5b484ce63eebe97d37f0c2386e68e93ea72e2f9c9f7a",
+    "build_tag": "2.49.9-20261206-0727",
+    "image_digest": "sha256:e1b8676b9a9c119e89e7091ec64fbeccd8a7c8d89dc6acd09c7afa4f1e332146",
     "build_inputs": {
       "n8n": {
         "version": "2.49.9",
@@ -43,10 +43,10 @@
         "runners_digest": "sha256:8d1fcd5f0f2d441f1adb24e890faaab9be2fa69167c74361cb440acaab30465f"
       },
       "yt_dlp": {
-        "tag": "2026.12.04.232701",
+        "tag": "2026.12.06.003813",
         "sha256": {
-          "yt-dlp_musllinux": "d8720bd09964bb5257c249a8d80b1679597e8ad1bb0dcee52fe261ea8bbf544b",
-          "yt-dlp_musllinux_aarch64": "c9d87ed0f74aab7dafcdd8c6e36050547e464285264093c227bf71d66b8dd156"
+          "yt-dlp_musllinux": "8502569f63b18d21efb38e96bc97657333401bf4dfcf0679cb57b643ab908ff5",
+          "yt-dlp_musllinux_aarch64": "382735259c62acf826ebd8c7c6e1026135bbaf397407ed35f246af492946fdec"
         }
       },
       "ffmpeg": {
