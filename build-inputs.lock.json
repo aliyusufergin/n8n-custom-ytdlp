@@ -5,10 +5,10 @@
     "runners_digest": "sha256:8d1fcd5f0f2d441f1adb24e890faaab9be2fa69167c74361cb440acaab30465f"
   },
   "yt_dlp": {
-    "tag": "2026.12.10.232943",
+    "tag": "2026.12.12.235104",
     "sha256": {
-      "yt-dlp_musllinux": "9e0ea42380fa62e8bcb4604e092252869d9a37425421ce832db42a2918fb911e",
-      "yt-dlp_musllinux_aarch64": "4900e11c035e2479f02c50e80692c83907dbb1193f8be305a8f2325732903bc0"
+      "yt-dlp_musllinux": "f8eae5e60522472bbc519b5b120e8c59711f80c92c130eba70f31c239911ef94",
+      "yt-dlp_musllinux_aarch64": "644ce25edcac13948dcf77ae876e2d249e3859b62dbb6f9f633891bb10f57a9a"
     }
   },
   "ffmpeg": {
@@ -16,10 +16,10 @@
     "image_digest": "sha256:dd09509d8c2152bfa601c8c20e3dd166bde906d37951b9f7e8bbd922267f5ac9"
   },
   "codex": {
-    "version": "0.177.3",
+    "version": "0.177.4",
     "sha256": {
-      "codex-x86_64-unknown-linux-musl.tar.gz": "bd983f2a0525cef736287e86eccc741b51867252eea891ecc2967ad6c83e191a",
-      "codex-aarch64-unknown-linux-musl.tar.gz": "88db59695c8cf9637ae9ac9978e037d969d11c1d862f7e26847af44803746080"
+      "codex-x86_64-unknown-linux-musl.tar.gz": "ce7f935d57c42f85e579062da33705e99bd1f88dd174d2abd866db077e63d22c",
+      "codex-aarch64-unknown-linux-musl.tar.gz": "191243322a421a9d6004051abae7258438566b726ac748d91a10c6aaf01bfeff"
     }
   },
   "agy": {
@@ -30,12 +30,12 @@
     }
   },
   "published": {
-    "build_tag": "2.49.9-20261211-1459",
-    "image_digest": "sha256:8e9e500d6383153afa7fd198413285adb7a1255919025f74b36b5a4e62fb466e"
+    "build_tag": "2.49.9-20261213-0421",
+    "image_digest": "sha256:aa1c2b439e648a836fe378ff9f674c46491e02e2fad7724137c831ead9e29743"
   },
   "published_ai_variant": {
-    "build_tag": "2.49.9-20261212-0930",
-    "image_digest": "sha256:131da670b695fee486ac296ee1957a2a3e52919f30953a5ab97512f541f7df89",
+    "build_tag": "2.49.9-20261213-0421",
+    "image_digest": "sha256:af57e94f22109c7eb20a1c5bd5322a1ca7c6853f5e31c938dffdb7611e692fe6",
     "build_inputs": {
       "n8n": {
         "version": "2.49.9",
@@ -43,10 +43,10 @@
         "runners_digest": "sha256:8d1fcd5f0f2d441f1adb24e890faaab9be2fa69167c74361cb440acaab30465f"
       },
       "yt_dlp": {
-        "tag": "2026.12.10.232943",
+        "tag": "2026.12.12.235104",
         "sha256": {
-          "yt-dlp_musllinux": "9e0ea42380fa62e8bcb4604e092252869d9a37425421ce832db42a2918fb911e",
-          "yt-dlp_musllinux_aarch64": "4900e11c035e2479f02c50e80692c83907dbb1193f8be305a8f2325732903bc0"
+          "yt-dlp_musllinux": "f8eae5e60522472bbc519b5b120e8c59711f80c92c130eba70f31c239911ef94",
+          "yt-dlp_musllinux_aarch64": "644ce25edcac13948dcf77ae876e2d249e3859b62dbb6f9f633891bb10f57a9a"
         }
       },
       "ffmpeg": {
@@ -54,10 +54,10 @@
         "image_digest": "sha256:dd09509d8c2152bfa601c8c20e3dd166bde906d37951b9f7e8bbd922267f5ac9"
       },
       "codex": {
-        "version": "0.177.3",
+        "version": "0.177.4",
         "sha256": {
-          "codex-x86_64-unknown-linux-musl.tar.gz": "bd983f2a0525cef736287e86eccc741b51867252eea891ecc2967ad6c83e191a",
-          "codex-aarch64-unknown-linux-musl.tar.gz": "88db59695c8cf9637ae9ac9978e037d969d11c1d862f7e26847af44803746080"
+          "codex-x86_64-unknown-linux-musl.tar.gz": "ce7f935d57c42f85e579062da33705e99bd1f88dd174d2abd866db077e63d22c",
+          "codex-aarch64-unknown-linux-musl.tar.gz": "191243322a421a9d6004051abae7258438566b726ac748d91a10c6aaf01bfeff"
         }
       },
       "agy": {
