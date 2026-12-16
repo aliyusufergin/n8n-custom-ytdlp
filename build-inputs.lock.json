@@ -16,17 +16,17 @@
     "image_digest": "sha256:dd09509d8c2152bfa601c8c20e3dd166bde906d37951b9f7e8bbd922267f5ac9"
   },
   "codex": {
-    "version": "0.177.4",
+    "version": "0.178.0",
     "sha256": {
-      "codex-x86_64-unknown-linux-musl.tar.gz": "ce7f935d57c42f85e579062da33705e99bd1f88dd174d2abd866db077e63d22c",
-      "codex-aarch64-unknown-linux-musl.tar.gz": "191243322a421a9d6004051abae7258438566b726ac748d91a10c6aaf01bfeff"
+      "codex-x86_64-unknown-linux-musl.tar.gz": "0509630fd2a65c6dd96b3bb6fdd7e3922c78899b324be86748f6fc3535b8705f",
+      "codex-aarch64-unknown-linux-musl.tar.gz": "bb12c2b70cfbdddf9a3026799980a02657e91bf295a94a1490b54f760b869dea"
     }
   },
   "agy": {
-    "version": "1.5.31",
+    "version": "1.5.32",
     "sha256": {
-      "agy_cli_linux_x64_musl.tar.gz": "5e9d60d67799b09bfbd223a847f87a6ba268f5d5dda16126ab83fce240909e4b",
-      "agy_cli_linux_arm64_musl.tar.gz": "b9c2bb007d25f4939efa4556607c44fd56e4fe255f7806d43eab6ca84e5bdc1b"
+      "agy_cli_linux_x64_musl.tar.gz": "0c083a2d9686a8a765dd4b855739021449af76d77edd764b0ca83389503e8d8e",
+      "agy_cli_linux_arm64_musl.tar.gz": "10106a35c3f8bc5a70eebc2b24282d01b93b115d425867e095a5509dc51a5717"
     }
   },
   "published": {
@@ -34,8 +34,8 @@
     "image_digest": "sha256:d9cd2aca04576def5a28c23b61230cb3e25b7919571fa0ef47c337f6a1eed990"
   },
   "published_ai_variant": {
-    "build_tag": "2.49.9-20261215-1353",
-    "image_digest": "sha256:16a9445765cb724e58a082ddbb6745d46d4ee0eef7a46dbe96628ce063718132",
+    "build_tag": "2.49.9-20261216-0830",
+    "image_digest": "sha256:270e92164101de1c67ccfe6a682a6b7fc226258886ab142f680a8af14e0d0beb",
     "build_inputs": {
       "n8n": {
         "version": "2.49.9",
@@ -54,17 +54,17 @@
         "image_digest": "sha256:dd09509d8c2152bfa601c8c20e3dd166bde906d37951b9f7e8bbd922267f5ac9"
       },
       "codex": {
-        "version": "0.177.4",
+        "version": "0.178.0",
         "sha256": {
-          "codex-x86_64-unknown-linux-musl.tar.gz": "ce7f935d57c42f85e579062da33705e99bd1f88dd174d2abd866db077e63d22c",
-          "codex-aarch64-unknown-linux-musl.tar.gz": "191243322a421a9d6004051abae7258438566b726ac748d91a10c6aaf01bfeff"
+          "codex-x86_64-unknown-linux-musl.tar.gz": "0509630fd2a65c6dd96b3bb6fdd7e3922c78899b324be86748f6fc3535b8705f",
+          "codex-aarch64-unknown-linux-musl.tar.gz": "bb12c2b70cfbdddf9a3026799980a02657e91bf295a94a1490b54f760b869dea"
         }
       },
       "agy": {
-        "version": "1.5.31",
+        "version": "1.5.32",
         "sha256": {
-          "agy_cli_linux_x64_musl.tar.gz": "5e9d60d67799b09bfbd223a847f87a6ba268f5d5dda16126ab83fce240909e4b",
-          "agy_cli_linux_arm64_musl.tar.gz": "b9c2bb007d25f4939efa4556607c44fd56e4fe255f7806d43eab6ca84e5bdc1b"
+          "agy_cli_linux_x64_musl.tar.gz": "0c083a2d9686a8a765dd4b855739021449af76d77edd764b0ca83389503e8d8e",
+          "agy_cli_linux_arm64_musl.tar.gz": "10106a35c3f8bc5a70eebc2b24282d01b93b115d425867e095a5509dc51a5717"
         }
       }
     }
