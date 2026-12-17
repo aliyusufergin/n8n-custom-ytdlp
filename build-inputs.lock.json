@@ -23,10 +23,10 @@
     }
   },
   "agy": {
-    "version": "1.5.32",
+    "version": "1.6.0",
     "sha256": {
-      "agy_cli_linux_x64_musl.tar.gz": "0c083a2d9686a8a765dd4b855739021449af76d77edd764b0ca83389503e8d8e",
-      "agy_cli_linux_arm64_musl.tar.gz": "10106a35c3f8bc5a70eebc2b24282d01b93b115d425867e095a5509dc51a5717"
+      "agy_cli_linux_x64_musl.tar.gz": "891278f1bce9c0bf1940b2bb1710f73905c80ebee1b40304139ff0e81ae5874a",
+      "agy_cli_linux_arm64_musl.tar.gz": "93e8f02faf9439705e0c347db66d9a6cdef6649596e4f1797ddc3360f48fe863"
     }
   },
   "published": {
@@ -34,8 +34,8 @@
     "image_digest": "sha256:d9cd2aca04576def5a28c23b61230cb3e25b7919571fa0ef47c337f6a1eed990"
   },
   "published_ai_variant": {
-    "build_tag": "2.49.9-20261216-0830",
-    "image_digest": "sha256:270e92164101de1c67ccfe6a682a6b7fc226258886ab142f680a8af14e0d0beb",
+    "build_tag": "2.49.9-20261217-2201",
+    "image_digest": "sha256:0f32f4ab8f7971816921e347d4ebb862d367c46c81e118fa9bf91c4177fd6304",
     "build_inputs": {
       "n8n": {
         "version": "2.49.9",
@@ -61,10 +61,10 @@
         }
       },
       "agy": {
-        "version": "1.5.32",
+        "version": "1.6.0",
         "sha256": {
-          "agy_cli_linux_x64_musl.tar.gz": "0c083a2d9686a8a765dd4b855739021449af76d77edd764b0ca83389503e8d8e",
-          "agy_cli_linux_arm64_musl.tar.gz": "10106a35c3f8bc5a70eebc2b24282d01b93b115d425867e095a5509dc51a5717"
+          "agy_cli_linux_x64_musl.tar.gz": "891278f1bce9c0bf1940b2bb1710f73905c80ebee1b40304139ff0e81ae5874a",
+          "agy_cli_linux_arm64_musl.tar.gz": "93e8f02faf9439705e0c347db66d9a6cdef6649596e4f1797ddc3360f48fe863"
         }
       }
     }
