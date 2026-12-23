@@ -5,10 +5,10 @@
     "runners_digest": "sha256:8d1fcd5f0f2d441f1adb24e890faaab9be2fa69167c74361cb440acaab30465f"
   },
   "yt_dlp": {
-    "tag": "2026.12.18.232715",
+    "tag": "2026.12.22.232701",
     "sha256": {
-      "yt-dlp_musllinux": "e93c382bbc373c391692384cb1c812a7afd96ce77045c916b6024c2c40345ed1",
-      "yt-dlp_musllinux_aarch64": "74792a5d1131984b7a85624f311136853c404faca0d8aa5fe3af1c88149ea79c"
+      "yt-dlp_musllinux": "1a1e95e959418b9a3e09b32a1c4edee0ece2e9bc11aa48a27935f36c02d0a48e",
+      "yt-dlp_musllinux_aarch64": "b65f14c3a4ca3b9c12c5e925aa1b0a8a06af910ed3210f29cdebbd3aab45996e"
     }
   },
   "ffmpeg": {
@@ -30,8 +30,8 @@
     }
   },
   "published": {
-    "build_tag": "2.49.9-20261219-0506",
-    "image_digest": "sha256:80ef8a5effe8163b315e8ab08b0576cac6740f84677ee2abc69e355703feae3d"
+    "build_tag": "2.49.9-20261223-0557",
+    "image_digest": "sha256:246b9520ebad60924b28efc4c0bd063bf8efce697345ec94ab9db2e73e0c6cca"
   },
   "published_ai_variant": {
     "build_tag": "2.49.9-20261219-0506",
