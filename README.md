@@ -1,5 +1,11 @@
 # n8n-custom-ytdlp
 
+> [!IMPORTANT]
+> **This project is archived.** Its images on Docker Hub (the custom image, the AI
+> variant and the companion runners image) are no longer updated. The last published
+> versions are for n8n 2.x. The rest of this README describes the project as it was
+> while it was maintained.
+
 The custom image `aliyusufergin/n8n-ytdlp` is the official [n8n](https://n8n.io/)
 2.x image with the [yt-dlp](https://github.com/yt-dlp/yt-dlp) nightly, ffmpeg and
 ffprobe added, so n8n workflows can download and process media. It follows n8n's
